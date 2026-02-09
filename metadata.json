@@ -1,0 +1,5 @@
+{
+  "name": "ProMotion AI Tasker MVP",
+  "description": "An intelligent project management platform that extracts tasks from unstructured text, provides smart assignments, and offers AI-driven risk nudges for streamlined team workflows.",
+  "requestFramePermissions": []
+}
